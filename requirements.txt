@@ -1,0 +1,9 @@
+numpy                   # Numerical computations
+pandas                  # Data loading and manipulation
+matplotlib              # Plotting
+seaborn                 # Statistical visualizations (required for EDA)
+scikit-learn            # Machine learning models and preprocessing
+jupyter                 # Running notebooks
+notebook                # Jupyter notebooks server
+joblib                  # Model persistence (Saving/loading trained models)
+streamlit               # Optional project prototype required by the capstone
