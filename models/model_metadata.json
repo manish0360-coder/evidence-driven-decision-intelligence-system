@@ -1,0 +1,43 @@
+{
+  "best_model": "Logistic Regression",
+  "metrics": {
+    "Accuracy": 0.837,
+    "Precision(N)": 0.725,
+    "Recall(N)": 0.763,
+    "F1(N)": 0.744
+  },
+  "numeric_features": [
+    "ApplicantIncome",
+    "CoapplicantIncome",
+    "LoanAmount",
+    "Loan_Amount_Term",
+    "TotalIncome",
+    "LoanToIncomeRatio"
+  ],
+  "categorical_features": [
+    "Gender",
+    "Married",
+    "Dependents",
+    "Education",
+    "Self_Employed",
+    "Property_Area",
+    "Credit_History"
+  ],
+  "decision_threshold": 0.5,
+  "random_state": 42,
+  "inference_defaults": {
+    "CoapplicantIncome": 0.0,
+    "Loan_Amount_Term": 360.0,
+    "Gender": "Male",
+    "Married": "Yes",
+    "Dependents": "0",
+    "Education": "Graduate",
+    "Self_Employed": "No"
+  },
+  "prototype_inputs": [
+    "total_income",
+    "loan_amount",
+    "credit_history",
+    "property_area"
+  ]
+}
