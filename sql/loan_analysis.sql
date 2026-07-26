@@ -4,7 +4,7 @@
 -- Project    : Evidence-Driven Decision Intelligence System (Capstone 4)
 -- File       : sql/loan_analysis.sql
 -- Author     : Manish Kumar
--- Created    : 2024-06-10
+-- Created    : 2026-07-16
 -- Milestone  : M1 — SQL Analysis
 -- Engine     : MySQL 8.x  (MySQL Workbench)
 -- Database   : evidence_driven_decision_system

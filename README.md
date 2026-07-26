@@ -143,5 +143,5 @@ and, given true repayment labels, reframe as genuine default prediction.
 
 ## Author
 
-Mack — Evidence-Driven Decision Intelligence System (Capstone 4).
-Demo video: _add link here_.
+Manish Kumar — Evidence-Driven Decision Intelligence System (Capstone 4).
+Demo video: _link to be added after recording_.
